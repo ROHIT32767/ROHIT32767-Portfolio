@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="960" height="600" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" role="img"><title>Client, load balancer, etcd and backend servers</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs><rect width="480" height="300" fill="#fff"/>
+<rect x="20" y="140" width="90" height="56" rx="5" fill="#e9f1fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="65" y="175" font-size="20" fill="#222" text-anchor="middle" font-weight="400">Client</text>
+<rect x="170" y="128" width="130" height="80" rx="5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="2"/>
+<text x="235" y="163.5" font-size="20" fill="#fff" text-anchor="middle" font-weight="400">Load</text>
+<text x="235" y="186.5" font-size="20" fill="#fff" text-anchor="middle" font-weight="400">balancer</text>
+<polyline points="110,168 170,168" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="365" y="58" width="98" height="52" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2"/>
+<text x="414" y="90.65" font-size="19" fill="#222" text-anchor="middle" font-weight="400">Server 1</text>
+<polyline points="300,168 365,84" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="365" y="142" width="98" height="52" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2"/>
+<text x="414" y="174.65" font-size="19" fill="#222" text-anchor="middle" font-weight="400">Server 2</text>
+<polyline points="300,168 365,168" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="365" y="226" width="98" height="52" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2"/>
+<text x="414" y="258.65" font-size="19" fill="#222" text-anchor="middle" font-weight="400">Server 3</text>
+<polyline points="300,168 365,252" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="170" y="20" width="130" height="50" rx="5" fill="#e9f1fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="235" y="52" font-size="20" fill="#222" text-anchor="middle" font-weight="400">etcd</text>
+<polyline points="235,70 235,128" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<polyline points="365,72 300,46" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="235" y="240" font-size="18" fill="#666" text-anchor="middle" font-weight="400">round robin</text>
+<text x="235" y="262" font-size="18" fill="#666" text-anchor="middle" font-weight="400">pick first</text>
+<text x="235" y="284" font-size="18" fill="#666" text-anchor="middle" font-weight="400">least load</text>
+</svg>
