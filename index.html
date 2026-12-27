@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rohit Gowlapalli</title>
+  <meta name="description" content="Rohit Gowlapalli is a software engineer at D. E. Shaw in Hyderabad, working on backend platforms used by people and AI agents.">
+  <meta property="og:title" content="Rohit Gowlapalli">
+  <meta property="og:description" content="Software engineer at D. E. Shaw, Hyderabad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div>
+        <h1>Rohit Gowlapalli</h1>
+        <p>I&rsquo;m a software engineer at <a href="https://www.deshaw.com/">D. E. Shaw</a> in Hyderabad, where I work on a workflow-orchestration platform shared by people and AI agents. I build its backend in Java and Spring, including the access control, rate limiting and audit trail that let agents use it safely.</p>
+        <p>I studied Computer Science at <a href="https://www.iiit.ac.in/">IIIT Hyderabad</a>, graduating with honours in 2025. Before that I interned at <a href="https://www.goldmansachs.com/">Goldman Sachs</a>, using LLMs to turn alerts into runnable workflows. I&rsquo;m most interested in distributed systems.</p>
+        <p class="links"><a href="mailto:rohitgowlapalli01@gmail.com">Email</a> / <a href="data/Rohit_Gowlapalli_Resume.pdf">Resume</a> / <a href="https://github.com/ROHIT32767">GitHub</a> / <a href="https://www.linkedin.com/in/rohit-gowlapalli-335b3425a/">LinkedIn</a></p>
+      </div>
+      <img class="photo" src="images/rohit.jpg" alt="Rohit Gowlapalli" width="300" height="300">
+    </header>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="row">
+        <p class="when">Jun 2025 &ndash; now</p>
+        <div>
+          <img class="logo" src="images/deshaw.png" alt="" onerror="this.remove()">
+          <h3>D. E. Shaw</h3>
+          <p class="meta">Senior Member of Technical Staff, Front Office Tech (promoted Dec 2026)</p>
+          <ul>
+            <li>Designed rate limiting and access control that let AI agents and scripts share the workflow platform with people, while human traffic keeps priority.</li>
+            <li>Built transactional APIs for bulk edits and migrations, and tracing that links every workflow change to the action behind it.</li>
+            <li>Fixed login failures during identity-provider outages, sped up startup and event handling, and led the platform&rsquo;s readiness for a firm-wide disaster-recovery drill.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <p class="when">May &ndash; Jul 2024</p>
+        <div>
+          <img class="logo" src="images/goldman-sachs.png" alt="" onerror="this.remove()">
+          <h3>Goldman Sachs</h3>
+          <p class="meta">Summer Analyst, Core Engineering</p>
+          <ul>
+            <li>Built a proof of concept in which an LLM turns alert descriptions into executable workflows, using retrieval (RAG) over existing ones.</li>
+            <li>Evaluated zero-shot, few-shot and chain-of-thought prompting for accuracy. Received a full-time return offer.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <a class="thumb" href="images/sts.svg"><img src="images/sts.svg" alt="Bar chart: Pearson correlation by method, from Doc2Vec at 0.40 to distilled MiniLM at 0.89" width="960" height="600" loading="lazy"></a>
+        <div>
+          <h3><a href="https://github.com/ROHIT32767/Semantic-Textual-Similarity">Semantic textual similarity</a></h3>
+          <p class="meta">Abhinav Reddy Boddu, <strong>Rohit Gowlapalli</strong>, Sasidhar Chavali</p>
+          <p class="meta"><em>Python, PyTorch</em>, May 2025</p>
+          <p class="meta"><a href="https://github.com/ROHIT32767/Semantic-Textual-Similarity">code</a></p>
+          <p>Scores how close two sentences are in meaning. We compared six approaches and distilled a fine-tuned BERT into the much smaller MiniLM, which beat it: 0.89 correlation with human ratings against 0.79.</p>
+        </div>
+      </article>
+      <article class="project">
+        <a class="thumb" href="images/kv-store.svg"><img src="images/kv-store.svg" alt="Diagram: a client connected to a master and backup master, which replicate to four nodes" width="960" height="600" loading="lazy"></a>
+        <div>
+          <h3><a href="https://github.com/ROHIT32767/Distributed-Shared-Memory">Distributed key-value store</a></h3>
+          <p class="meta">Manuj Garg, Pranav Gupta, <strong>Rohit Gowlapalli</strong></p>
+          <p class="meta"><em>Go</em>, Apr 2025</p>
+          <p class="meta"><a href="https://github.com/ROHIT32767/Distributed-Shared-Memory">code</a> / <a href="https://github.com/ROHIT32767/Distributed-Shared-Memory/blob/HEAD/docs/Report.md">report</a></p>
+          <p>A replicated key-value store that keeps working when its master dies. Writes go to a quorum of nodes, reads are settled by majority vote, and clients fail over to a hot-standby master on their own.</p>
+        </div>
+      </article>
+      <article class="project">
+        <a class="thumb" href="images/grpc.svg"><img src="images/grpc.svg" alt="Diagram: a client, a load balancer using etcd for discovery, and three backend servers" width="960" height="600" loading="lazy"></a>
+        <div>
+          <h3><a href="https://github.com/ROHIT32767/gRPC-Remote-Procedure-Calls">Distributed systems with gRPC</a></h3>
+          <p class="meta"><em>Python, gRPC, etcd</em>, Apr 2025</p>
+          <p class="meta"><a href="https://github.com/ROHIT32767/gRPC-Remote-Procedure-Calls">code</a></p>
+          <p>A load balancer that finds its servers through etcd, a small MapReduce, and a payment gateway that keeps transfers consistent with two-phase commit.</p>
+        </div>
+      </article>
+      <article class="project">
+        <a class="thumb" href="images/instacommerce.svg"><img src="images/instacommerce.svg" alt="Diagram: a React frontend, an API gateway with a service registry, and eight services" width="960" height="600" loading="lazy"></a>
+        <div>
+          <h3><a href="https://github.com/SE-Project-3-Team-18/InstaCommerce">InstaCommerce</a></h3>
+          <p class="meta">Team project</p>
+          <p class="meta"><em>React, Node.js, MongoDB, Stripe</em>, Mar 2024</p>
+          <p class="meta"><a href="https://github.com/SE-Project-3-Team-18/InstaCommerce">code</a></p>
+          <p>An online marketplace built as eight microservices behind an API gateway, which finds each one through a service registry.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education and teaching</h2>
+      <div class="row">
+        <p class="when">2021 &ndash; 2025</p>
+        <div>
+          <h3>IIIT Hyderabad</h3>
+          <p class="meta">B.Tech (Honours) in Computer Science and Engineering, CGPA 9.39/10</p>
+          <p>Dean&rsquo;s List, awarded to the top 5% of the batch.</p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="when">2023 &ndash; 2024</p>
+        <div>
+          <h3>Teaching assistant, IIIT Hyderabad</h3>
+          <p class="meta">Introduction to Information Security (head TA); Probability and Statistics (TA)</p>
+          <p>Taught tutorials, held office hours and graded exams.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="honours">
+      <h2>Honours</h2>
+      <ul>
+        <li>Awarded the Micron URAM Scholarship, given to 60 undergraduates across India.</li>
+        <li>Ranked 498th among 939,000 candidates in JEE Main 2021, and 1,116th among 141,000 in JEE Advanced.</li>
+        <li>Earned the KVPY Fellowship two years running, ranking 701st nationally in 2019 and 474th in 2020.</li>
+      </ul>
+    </section>
+
+    <section id="competitive-programming">
+      <h2>Competitive programming</h2>
+      <p><a href="https://leetcode.com/u/Kalki2898AD/">LeetCode</a> Knight (2041, top 2%), <a href="https://www.codechef.com/users/rohit32767">CodeChef</a> 4-star (1807), <a href="https://codeforces.com/profile/BlueBird45">Codeforces</a> Specialist (1457).</p>
+    </section>
+
+    <footer>
+      <p>Layout inspired by <a href="https://jonbarron.info/">Jon Barron&rsquo;s website</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>

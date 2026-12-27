@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="960" height="600" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" role="img"><title>Pearson correlation on the test set by method</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs><rect width="480" height="300" fill="#fff"/>
+<text x="168" y="43" font-size="19" fill="#222" text-anchor="end" font-weight="400">Doc2Vec</text>
+<rect x="180" y="22" width="104.4" height="28" fill="#b9cde4"/>
+<text x="291.442" y="43" font-size="18" fill="#222" text-anchor="start" font-weight="400">0.40</text>
+<text x="168" y="82" font-size="19" fill="#222" text-anchor="end" font-weight="400">RNN</text>
+<rect x="180" y="61" width="173.3" height="28" fill="#b9cde4"/>
+<text x="360.316" y="82" font-size="18" fill="#222" text-anchor="start" font-weight="400">0.67</text>
+<text x="168" y="121" font-size="19" fill="#222" text-anchor="end" font-weight="400">LSTM</text>
+<rect x="180" y="100" width="184.9" height="28" fill="#b9cde4"/>
+<text x="371.938" y="121" font-size="18" fill="#222" text-anchor="start" font-weight="400">0.71</text>
+<text x="168" y="160" font-size="19" fill="#222" text-anchor="end" font-weight="400">CNN</text>
+<rect x="180" y="139" width="193.0" height="28" fill="#b9cde4"/>
+<text x="379.998" y="160" font-size="18" fill="#222" text-anchor="start" font-weight="400">0.74</text>
+<text x="168" y="199" font-size="19" fill="#222" text-anchor="end" font-weight="400">BERT</text>
+<rect x="180" y="178" width="205.5" height="28" fill="#b9cde4"/>
+<text x="392.478" y="199" font-size="18" fill="#222" text-anchor="start" font-weight="400">0.79</text>
+<text x="168" y="238" font-size="19" fill="#222" text-anchor="end" font-weight="600">Distilled MiniLM</text>
+<rect x="180" y="217" width="232.5" height="28" fill="#1f5fa8"/>
+<text x="419.518" y="238" font-size="18" fill="#222" text-anchor="start" font-weight="400">0.89</text>
+<text x="180" y="280" font-size="18" fill="#666" text-anchor="start" font-weight="400">Pearson correlation (test set)</text>
+</svg>
