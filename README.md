@@ -7,7 +7,6 @@ Personal site of Rohit Gowlapalli. Plain HTML and CSS, with no build step or dep
 | `index.html` | All the content |
 | `style.css` | All the styling |
 | `images/` | Photo, project figures (SVG) and favicon |
-| `data/` | Resume PDF |
 
 ## Preview
 
@@ -22,6 +21,10 @@ GitHub Pages serves the `gh-pages` branch. After committing to `master`, run:
 ```
 
 It pushes `master`, then publishes the same files to `gh-pages`.
+
+## Updating the resume
+
+The Resume link opens a PDF on Google Drive. In Drive, use **Manage versions** on that file to upload a new one, so the link stays the same.
 
 ## Adding a project
 

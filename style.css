@@ -59,7 +59,7 @@ code { font-size: 0.9em; }
 .meta strong { color: var(--text); }
 .meta + p:not(.meta) { margin-top: 8px; }
 
-.logo { float: right; height: 32px; width: auto; max-width: 130px; margin-left: 16px; object-fit: contain; }
+.logo { display: block; width: auto; height: auto; max-width: 110px; max-height: 48px; margin: 10px 0 6px; }
 
 .project {
   display: grid;
